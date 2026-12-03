@@ -1,0 +1,35 @@
+# C/C++ compiler outputs
+a.out
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Debug and crash artifacts
+*.dSYM/
+*.pdb
+*.ilk
+core
+core.*
+
+# CMake build outputs
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Local editor and OS files
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
